@@ -1,7 +1,7 @@
 package mediatheque.service;
 import mediatheque.model.Media;
 
-class Mediatheque{
+public class Mediatheque{
     private Media[] medias;
     private int nbMedias;
 

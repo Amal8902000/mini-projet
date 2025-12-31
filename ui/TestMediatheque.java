@@ -3,7 +3,7 @@ package mediatheque.ui;
 import mediatheque.model.*;
 import mediatheque.service.Mediatheque;
 
-class TestMediatheque{
+public class TestMediatheque{
     public Static void main (String[] args){
      Mediatheque mediatheque = new Mediatheque (10);
 
